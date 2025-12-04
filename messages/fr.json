@@ -1,0 +1,407 @@
+{
+  "hero": {
+    "slide1Title": "Façonnez l'Avenir avec l'IA et la Robotique",
+    "slide1Subtitle": "L'Institution Première d'Amérique du Nord pour l'Intelligence Artificielle, la Robotique et l'Éducation en Intelligence Incarnée",
+    "slide1Button": "Explorer les Programmes",
+    "slide2Title": "Où l'Innovation Rencontre l'Excellence",
+    "slide2Subtitle": "Rejoignez des milliers d'étudiants dans le monde entier qui obtiennent des certifications reconnues internationalement en IA et Robotique",
+    "slide2Button": "Commencez Aujourd'hui"
+  },
+  "about21": {
+    "badge": "Pourquoi Choisir NAARC",
+    "title": "Écosystème Complet d'Éducation en IA et Robotique",
+    "feature1Title": "Programmes d'Experts",
+    "feature1Desc": "Curriculum par des scientifiques en IA et professeurs",
+    "feature2Title": "Intelligence Incarnée",
+    "feature2Desc": "Leader mondial en intégration d'IA incarnée et robotique",
+    "feature3Title": "Certification Mondiale",
+    "feature3Desc": "Accréditations reconnues internationalement pour tous",
+    "feature4Title": "Formation Compétitive",
+    "feature4Desc": "Préparation pour FLL, VEX, RoboCup et défis d'IA"
+  },
+  "about29": {
+    "title": "À Propos de NAARC",
+    "lead": "Le Collège Nord-Américain d'IA et de Robotique est une institution indépendante fondée par d'éminents scientifiques en IA, des chercheurs en intelligence incarnée, des ingénieurs en robotique et des experts en éducation STEM des États-Unis et du Canada.",
+    "paragraph1": "Nous nous spécialisons dans l'éducation en IA, robotique et intelligence incarnée, offrant une formation de classe mondiale, des certifications reconnues internationalement et un soutien complet aux compétitions mondiales pour les apprenants K-12, l'enseignement supérieur et les professionnels.",
+    "paragraph2": "Notre mission est d'établir un centre d'excellence mondialement reconnu en éducation d'IA et de robotique, cultivant des leaders innovants qui façonneront l'avenir de la technologie intelligente.",
+    "button": "En Savoir Plus"
+  },
+  "programs": {
+    "badge": "Programmes Principaux",
+    "title": "Programmes de Formation et Certification",
+    "categoryLabel": "Programme",
+    "program1Title": "Formation IA & Robotique",
+    "program1Desc": "Programmes en ligne et sur site couvrant les fondamentaux de l'IA, la programmation robotique et les systèmes autonomes",
+    "program2Title": "Certification Instructeurs",
+    "program2Desc": "Formation professionnelle pour éducateurs en enseignement de l'IA, instruction robotique et pédagogie STEM",
+    "program3Title": "Certification Étudiants",
+    "program3Desc": "Accréditations internationales en littératie IA, ingénierie robotique et intelligence incarnée",
+    "program4Title": "Préparation Compétitions",
+    "program4Desc": "Formation experte pour FLL, VEX, RoboCup et défis internationaux d'innovation en IA",
+    "program5Title": "Développement Laboratoires",
+    "program5Desc": "Solutions complètes pour construire des laboratoires d'IA et robotique et centres de formation",
+    "program6Title": "Projets d'Ingénierie",
+    "program6Desc": "Apprentissage pratique par projets en vision par ordinateur, raisonnement multimodal et plus"
+  },
+  "cta1": {
+    "badge": "Prêt à Commencer?",
+    "title": "Progressez en IA et Robotique",
+    "button": "Commencez Aujourd'hui"
+  },
+  "certifications": {
+    "badge": "Certifications & Compétitions",
+    "title": "Accréditations Reconnues Internationalement",
+    "studentCategory": "Certification Étudiante",
+    "instructorCategory": "Certification Instructeur",
+    "competitionCategory": "Compétition",
+    "cert1Title": "Certificat de Littératie en IA",
+    "cert2Title": "Certificat d'Ingénierie Robotique",
+    "cert3Title": "Compétence en Intelligence Incarnée",
+    "cert4Title": "Certification d'Enseignement en IA",
+    "cert5Title": "Certification d'Instruction en Robotique",
+    "cert6Title": "Formation FLL, VEX & RoboCup"
+  },
+  "cta2": {
+    "title": "Transformez Votre Parcours en IA et Robotique",
+    "button": "En Savoir Plus Sur Nous"
+  },
+  "facts": {
+    "title": "Rejoignez Notre Communauté Mondiale",
+    "subtitle": "NAARC est approuvé par des milliers d'étudiants, d'éducateurs et d'institutions.",
+    "description": "Notre écosystème complet soutient les apprenants à chaque étape, de la formation de base aux certifications avancées et compétitions internationales.",
+    "stat1": "Étudiants Formés",
+    "stat2": "Institutions Partenaires",
+    "stat3": "Instructeurs Certifiés",
+    "stat4": "Pays Atteints"
+  },
+  "testimonial": {
+    "title": "Histoires de Réussite",
+    "testimonial1": "Après avoir terminé le programme de formation en IA de NAARC, j'ai obtenu un poste d'ingénieur IA dans une entreprise technologique de premier plan. Les projets pratiques et la certification m'ont donné la confiance dont j'avais besoin.",
+    "name1": "Michael Chen",
+    "position1": "Ingénieur IA chez TechCorp",
+    "testimonial2": "La certification en robotique de NAARC m'a ouvert des portes que je n'aurais jamais cru possibles. Dans les 3 mois suivant la fin du programme, j'ai rejoint une startup innovante en robotique en tant que développeur robotique.",
+    "name2": "Sarah Johnson",
+    "position2": "Développeur Robotique chez RoboTech",
+    "testimonial3": "La formation en intelligence incarnée chez NAARC a été transformatrice. Je travaille maintenant comme spécialiste en apprentissage automatique, appliquant tout ce que j'ai appris aux systèmes autonomes du monde réel.",
+    "name3": "David Martinez",
+    "position3": "Spécialiste ML chez AutoDrive Inc"
+  },
+  "testimonialHome": {
+    "badge": "Succès des Étudiants",
+    "title": "Histoires de Réussite de Nos Étudiants",
+    "name1": "Emma Williams",
+    "position1": "Stagiaire en Recherche IA",
+    "text1": "Le programme complet d'IA de NAARC m'a donné les compétences et la confiance pour poursuivre ma carrière de rêve dans la recherche en intelligence artificielle.",
+    "name2": "Raj Patel",
+    "position2": "Ingénieur Robotique",
+    "text2": "La formation pratique en robotique et la certification internationale de NAARC m'ont aidé à obtenir un poste dans une entreprise de robotique de premier plan.",
+    "name3": "Sophie Dubois",
+    "position3": "Éducatrice STEM",
+    "text3": "En tant qu'éducatrice, le programme de certification des instructeurs de NAARC m'a équipée de méthodes d'enseignement de pointe pour l'IA et la robotique.",
+    "name4": "James Kim",
+    "position4": "Gagnant de Compétition",
+    "text4": "Le programme de préparation aux compétitions de NAARC a été déterminant pour que notre équipe remporte le championnat régional VEX Robotics."
+  },
+  "team": {
+    "badge": "Équipe d'Experts",
+    "title": "Experts en IA et Robotique de Classe Mondiale",
+    "subtitle": "Expert NAARC",
+    "position1": "Scientifique en Recherche IA",
+    "position2": "Professeur de Robotique",
+    "position3": "Spécialiste en Intelligence Incarnée",
+    "position4": "Ingénieur Senior de l'Industrie"
+  },
+  "contactHome": {
+    "badge": "Contactez-Nous",
+    "title": "Prêt à Commencer? Connectons-nous.",
+    "addressLabel": "Adresse",
+    "emailLabel": "E-mail",
+    "button": "Nous Contacter"
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À Propos",
+    "programs": "Programmes",
+    "certifications": "Certifications",
+    "competitions": "Compétitions",
+    "contact": "Contact",
+    "getStarted": "Commencer"
+  },
+  "home": {
+    "hero": {
+      "title": "Collège Nord-Américain d'IA et de Robotique",
+      "subtitle": "Autonomiser la Prochaine Génération d'Innovateurs en IA et Robotique",
+      "description": "NAARC est une institution nord-américaine de premier plan spécialisée dans l'éducation en IA, robotique et intelligence incarnée. Nous offrons une formation de classe mondiale, des certifications et un soutien aux compétitions pour les apprenants K-12, l'enseignement supérieur et les professionnels.",
+      "cta": "Explorer les Programmes",
+      "ctaSecondary": "En Savoir Plus"
+    },
+    "about": {
+      "badge": "Qui Sommes-Nous",
+      "title": "Construire l'Avenir des Systèmes Intelligents",
+      "description": "Fondé par des scientifiques en IA, des chercheurs en intelligence incarnée, des ingénieurs en robotique et des experts en éducation STEM de toute l'Amérique du Nord, NAARC propose des programmes reconnus internationalement qui préparent les étudiants à l'ère intelligente.",
+      "feature1Title": "Programme Dirigé par des Experts",
+      "feature1Desc": "Développé par des chercheurs en IA et des professeurs de robotique de premier plan",
+      "feature2Title": "Reconnaissance Mondiale",
+      "feature2Desc": "Système de certification exportable internationalement",
+      "feature3Title": "Écosystème Complet",
+      "feature3Desc": "Formation, certification, compétitions et laboratoires d'innovation",
+      "feature4Title": "Intelligence Incarnée",
+      "feature4Desc": "Focus spécialisé sur les applications d'IA de pointe"
+    },
+    "programs": {
+      "badge": "Nos Programmes",
+      "title": "Éducation Complète en IA et Robotique",
+      "description": "Des concepts fondamentaux aux applications avancées, nos programmes couvrent tout le spectre de l'éducation en IA et robotique.",
+      "program1": "Fondamentaux et Formation Avancée en IA",
+      "program1Desc": "Maîtriser l'intelligence artificielle des bases aux applications avancées",
+      "program2": "Programmation et Contrôle Robotique",
+      "program2Desc": "Apprendre la conception, la programmation et les systèmes autonomes de robots",
+      "program3": "Intelligence Incarnée",
+      "program3Desc": "Explorer l'intersection de l'IA, de la robotique et des systèmes physiques",
+      "program4": "Vision par Ordinateur et Perception",
+      "program4Desc": "Développer des compétences en reconnaissance visuelle et traitement de capteurs",
+      "program5": "Raisonnement Multimodal",
+      "program5Desc": "Intégrer plusieurs modalités d'IA pour une prise de décision complexe",
+      "program6": "Projets d'Innovation en Ingénierie",
+      "program6Desc": "Appliquer les connaissances par l'apprentissage pratique basé sur des projets"
+    },
+    "certifications": {
+      "badge": "Certifications",
+      "title": "Accréditations Reconnues Internationalement",
+      "description": "Obtenez des certifications qui démontrent votre expertise et ouvrent des portes à l'échelle mondiale.",
+      "studentTitle": "Certifications Étudiantes",
+      "studentCert1": "Certificat de Littératie en IA",
+      "studentCert2": "Certificat d'Ingénierie Robotique",
+      "studentCert3": "Compétence en Intelligence Incarnée",
+      "studentCert4": "Évaluation de Portfolio de Projets IA",
+      "instructorTitle": "Certifications Instructeurs",
+      "instructorCert1": "Compétence en Enseignement de l'IA",
+      "instructorCert2": "Certification d'Instruction en Robotique",
+      "instructorCert3": "Coaching de Projets d'Intelligence Incarnée",
+      "instructorCert4": "Pédagogie STEM et Méthodes PBL"
+    },
+    "competitions": {
+      "badge": "Compétitions",
+      "title": "Compétitionner sur la Scène Mondiale",
+      "description": "Participez à des compétitions internationales prestigieuses de robotique et d'IA avec formation et soutien d'experts.",
+      "comp1": "FLL (FIRST LEGO League)",
+      "comp2": "VEX Robotics",
+      "comp3": "RoboCup",
+      "comp4": "Défi d'Innovation en IA",
+      "comp5": "Coupe d'Innovation en Ingénierie d'Amérique du Nord (NAEIC)"
+    },
+    "labs": {
+      "badge": "Laboratoires d'Innovation",
+      "title": "Environnements d'Apprentissage de Pointe",
+      "description": "Nous aidons les institutions à construire des installations d'IA et de robotique de classe mondiale.",
+      "lab1": "Laboratoires d'Innovation en IA et Robotique",
+      "lab2": "Centres de Formation en Intelligence Incarnée",
+      "lab3": "Studios de Projets d'Ingénierie",
+      "lab4": "Centres Technologiques de Campus"
+    },
+    "cta": {
+      "title": "Prêt à Façonner l'Avenir?",
+      "description": "Rejoignez NAARC et faites partie de la prochaine génération d'innovateurs en IA et robotique.",
+      "button": "Commencez Aujourd'hui"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "À Propos de NAARC",
+      "subtitle": "Leader de l'Éducation en IA et Robotique en Amérique du Nord"
+    },
+    "mission": {
+      "badge": "Notre Mission",
+      "title": "Cultiver les Futurs Innovateurs",
+      "description": "Établir un centre d'excellence mondialement reconnu en éducation d'IA et de robotique, préparant les étudiants à diriger et innover dans un monde piloté par l'IA."
+    },
+    "vision": {
+      "title": "Notre Vision",
+      "description": "Être la destination de premier choix pour l'éducation en IA et robotique, reconnue mondialement pour l'excellence en intelligence incarnée et en pédagogie STEM innovante."
+    },
+    "values": {
+      "title": "Nos Valeurs",
+      "value1": "Excellence en Éducation",
+      "value1Desc": "Offrir un programme et un enseignement de classe mondiale",
+      "value2": "Innovation et Recherche",
+      "value2Desc": "Faire progresser les frontières de l'IA et de la robotique",
+      "value3": "Collaboration Mondiale",
+      "value3Desc": "Construire des partenariats à travers les continents",
+      "value4": "Succès des Étudiants",
+      "value4Desc": "Permettre à chaque apprenant d'atteindre son potentiel"
+    },
+    "experts": {
+      "badge": "Comité Consultatif d'Experts",
+      "title": "Guidés par les Leaders de l'Industrie",
+      "description": "Notre autorité académique est soutenue par un conseil distingué d'experts qui développent les normes de programme, les systèmes de certification et les cadres d'évaluation des compétitions.",
+      "expert1": "Scientifiques en Recherche IA d'Amérique du Nord",
+      "expert2": "Professeurs de Robotique Universitaires",
+      "expert3": "Experts en Intelligence Incarnée",
+      "expert4": "Ingénieurs Seniors de l'Industrie",
+      "expert5": "Concepteurs de Programmes STEM Internationaux",
+      "expert6": "Juges de Compétitions Mondiales"
+    },
+    "advantages": {
+      "badge": "Pourquoi Choisir NAARC",
+      "title": "Avantages Uniques",
+      "adv1": "Cadre Académique Authentiquement Nord-Américain",
+      "adv1Desc": "Système académique indépendant nord-américain conforme aux normes mondiales",
+      "adv2": "Spécialisation en Intelligence Incarnée",
+      "adv2Desc": "Leader mondial en éducation d'IA incarnée et intégration robotique",
+      "adv3": "Écosystème Éducatif Complet",
+      "adv3Desc": "Formation, certification, compétitions, développement des enseignants et solutions de laboratoire",
+      "adv4": "Reconnaissance Internationale",
+      "adv4Desc": "Certifications acceptées mondialement avec mise en œuvre internationale",
+      "adv5": "Apprentissage Flexible",
+      "adv5Desc": "Options de formation en ligne et sur site pour divers besoins d'apprentissage",
+      "adv6": "Connexions Industrielles",
+      "adv6Desc": "Voies directes vers des carrières en IA, robotique et automatisation"
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "Contactez-Nous",
+      "subtitle": "Entrez en Contact avec NAARC"
+    },
+    "form": {
+      "title": "Envoyez-Nous un Message",
+      "description": "Vous avez des questions sur nos programmes, certifications ou partenariats? Nous sommes là pour vous aider.",
+      "name": "Nom Complet",
+      "email": "Adresse Email",
+      "phone": "Numéro de Téléphone",
+      "subject": "Sujet",
+      "message": "Message",
+      "submit": "Envoyer le Message",
+      "success": "Merci! Nous vous répondrons bientôt.",
+      "error": "Quelque chose s'est mal passé. Veuillez réessayer."
+    },
+    "info": {
+      "title": "Informations de Contact",
+      "address": "Adresse",
+      "addressValue": "Amérique du Nord",
+      "email": "Email",
+      "emailValue": "info@naarc.edu",
+      "phone": "Téléphone",
+      "phoneValue": "+1 (XXX) XXX-XXXX"
+    },
+    "programs": {
+      "title": "Demandes de Renseignements sur les Programmes",
+      "description": "Intéressé par nos programmes de formation ou certifications?"
+    },
+    "partnerships": {
+      "title": "Opportunités de Partenariat",
+      "description": "Explorez les opportunités de collaboration avec NAARC"
+    },
+    "support": {
+      "title": "Support Étudiant",
+      "description": "Obtenez de l'aide avec les cours, certifications ou compétitions"
+    }
+  },
+  "footer": {
+    "about": "NAARC est une institution nord-américaine de premier plan spécialisée dans l'éducation en IA, robotique et intelligence incarnée.",
+    "quickLinks": "Liens Rapides",
+    "programs": "Programmes",
+    "certifications": "Certifications",
+    "competitions": "Compétitions",
+    "contact": "Contact",
+    "legal": "Légal",
+    "privacy": "Politique de Confidentialité",
+    "terms": "Conditions d'Utilisation",
+    "followUs": "Suivez-Nous",
+    "copyright": "© 2024 NAARC. Tous droits réservés."
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "programs": "Programmes",
+    "aiTraining": "Formation IA",
+    "robotics": "Robotique",
+    "embodiedIntelligence": "Intelligence Incarnée",
+    "certifications": "Certifications",
+    "studentCert": "Certifications Étudiants",
+    "instructorCert": "Certifications Instructeurs",
+    "faq": "FAQ",
+    "contact": "Contact"
+  },
+  "faq": {
+    "title": "FAQ",
+    "subtitle": "Vous ne trouvez pas votre réponse ? Contactez-nous via notre formulaire.",
+    "q1": "Quels programmes propose NAARC?",
+    "a1": "NAARC propose des programmes complets d'éducation en IA et robotique, incluant des cours de formation pour étudiants, des programmes de certification pour instructeurs, la préparation aux compétitions internationales (FLL, VEX, RoboCup) et des ateliers de développement professionnel. Nous servons les étudiants de la maternelle à la 12e année, les éducateurs et les professionnels souhaitant développer leurs compétences en intelligence artificielle et robotique.",
+    "q2": "Les certifications NAARC sont-elles reconnues internationalement?",
+    "a2": "Oui, les certifications NAARC sont des accréditations reconnues internationalement. Nos programmes sont développés par des scientifiques en IA et des experts en robotique de premier plan, et nos certifications sont acceptées par les établissements d'enseignement et les employeurs du monde entier. Nous maintenons des partenariats avec des organisations mondiales pour garantir que nos normes répondent aux critères internationaux.",
+    "q3": "Quelles sont les conditions d'admission?",
+    "a3": "Les conditions d'admission varient selon le programme. Pour les programmes étudiants, nous accueillons les apprenants du primaire au secondaire intéressés par l'IA et la robotique. La certification d'instructeur nécessite une expérience d'enseignement ou une formation pertinente. Les programmes professionnels peuvent exiger des prérequis techniques. Contactez notre équipe d'admission pour les exigences spécifiques.",
+    "q4": "Proposez-vous des cours en ligne ou en présentiel?",
+    "a4": "Nous proposons des options d'apprentissage en ligne et sur site pour s'adapter aux différentes préférences et horaires. Nos programmes en ligne comprennent des sessions interactives en direct, des cours enregistrés et des laboratoires virtuels pratiques. Les programmes sur site sont disponibles dans nos emplacements de Montréal et Toronto, offrant l'accès à des laboratoires de robotique de pointe.",
+    "q5": "Comment puis-je me préparer aux compétitions de robotique?",
+    "a5": "NAARC propose des programmes spécialisés de préparation aux compétitions pour FLL (FIRST LEGO League), VEX Robotics, RoboCup et autres défis internationaux d'IA. Notre formation comprend le développement de compétences techniques, le coaching stratégique, la collaboration d'équipe et des compétitions simulées. Nos étudiants obtiennent régulièrement des classements élevés dans les compétitions mondiales.",
+    "q6": "Quelles opportunités de carrière sont disponibles après avoir terminé les programmes NAARC?",
+    "a6": "Les diplômés de NAARC poursuivent diverses carrières incluant l'ingénierie en IA, le développement robotique, les systèmes d'automatisation, les postes de recherche et l'éducation STEM. Notre certification d'instructeur ouvre des opportunités dans les écoles, centres de formation et entreprises de technologie éducative. De nombreux étudiants poursuivent également des études avancées dans les meilleures universités du monde."
+  },
+  "contactPage": {
+    "title": "Contactez-nous",
+    "addressTitle": "Adresse",
+    "address": "Montréal, Toronto, Canada",
+    "emailTitle": "Courriel",
+    "formTitle": "Envoyez-nous un message",
+    "formSubtitle": "Contactez-nous via notre formulaire et nous vous répondrons rapidement."
+  },
+  "contactForm": {
+    "firstName": "Prénom *",
+    "lastName": "Nom *",
+    "email": "Courriel *",
+    "selectDepartment": "Sélectionnez un département",
+    "admissions": "Admissions",
+    "programs": "Programmes",
+    "certifications": "Certifications",
+    "generalInquiry": "Demande générale",
+    "message": "Message *",
+    "messagePlaceholder": "Votre message",
+    "submit": "Envoyer le message",
+    "requiredFields": "Ces champs sont obligatoires.",
+    "looksGood": "Parfait !",
+    "firstNameError": "Veuillez entrer votre prénom.",
+    "lastNameError": "Veuillez entrer votre nom.",
+    "emailError": "Veuillez fournir une adresse courriel valide.",
+    "departmentError": "Veuillez sélectionner un département.",
+    "messageError": "Veuillez entrer votre message."
+  },
+  "aboutHero": {
+    "title1": "Autonomiser la prochaine génération d'",
+    "title2": "innovateurs en IA et robotique",
+    "subtitle": "L'institution leader en Amérique du Nord dédiée à l'avancement de l'intelligence artificielle, de la robotique et de l'éducation en intelligence incarnée.",
+    "button": "Contactez-nous"
+  },
+  "aboutContent": {
+    "badge": "Qui sommes-nous?",
+    "title": "Innover par l'Éducation",
+    "description": "NAARC est une institution nord-américaine indépendante fondée par d'éminents scientifiques en IA, des chercheurs en intelligence incarnée, des ingénieurs en robotique et des experts en éducation STEM des États-Unis et du Canada. Nous nous spécialisons dans la formation de classe mondiale, les certifications reconnues internationalement et le soutien complet aux compétitions pour les apprenants de tous niveaux.",
+    "point1": "Curriculum dirigé par des experts, développé par des scientifiques en IA et professeurs de robotique de premier plan",
+    "point2": "Certifications reconnues internationalement et acceptées par les institutions et employeurs du monde entier",
+    "point3": "Écosystème de formation complet de la maternelle au développement professionnel",
+    "point4": "Excellence éprouvée dans la préparation des étudiants aux compétitions mondiales de robotique"
+  },
+  "aboutCards": {
+    "visionTitle": "Notre Vision",
+    "visionDesc": "Être un leader mondialement reconnu en éducation d'IA et de robotique, cultivant des esprits innovants qui façonneront l'avenir de la technologie intelligente et de l'automatisation.",
+    "missionTitle": "Notre Mission",
+    "missionDesc": "Fournir une formation de classe mondiale en IA, robotique et intelligence incarnée, des certifications reconnues internationalement et un soutien complet aux compétitions mondiales pour les apprenants de la maternelle à la 12e année, l'enseignement supérieur et les professionnels.",
+    "valuesTitle": "Nos Valeurs",
+    "valuesDesc": "Excellence éducative, esprit d'innovation, normes internationales et réussite des étudiants. Nous nous engageons à offrir des expériences d'apprentissage exceptionnelles qui permettent à chaque étudiant de réaliser son plein potentiel."
+  },
+  "footer": {
+    "copyright": "© 2025 NAARC. Tous droits réservés.",
+    "contactTitle": "Contactez-nous",
+    "quickLinksTitle": "Liens rapides",
+    "aboutUs": "À propos",
+    "programs": "Programmes",
+    "certifications": "Certifications",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "newsletterTitle": "Notre infolettre",
+    "newsletterDesc": "Abonnez-vous à notre infolettre pour recevoir nos nouvelles et mises à jour.",
+    "emailPlaceholder": "Adresse courriel",
+    "joinButton": "Rejoindre"
+  }
+}

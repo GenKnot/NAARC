@@ -1,0 +1,407 @@
+{
+  "hero": {
+    "slide1Title": "用人工智能与机器人塑造未来",
+    "slide1Subtitle": "北美顶尖的人工智能、机器人与具身智能教育机构",
+    "slide1Button": "探索课程",
+    "slide2Title": "创新与卓越的交汇之地",
+    "slide2Subtitle": "加入全球数千名学生，获得国际认可的人工智能与机器人认证",
+    "slide2Button": "立即开始"
+  },
+  "about21": {
+    "badge": "为什么选择 NAARC",
+    "title": "完整的人工智能与机器人教育生态系统",
+    "feature1Title": "专家主导课程",
+    "feature1Desc": "由顶尖人工智能科学家和机器人教授开发",
+    "feature2Title": "具身智能专注",
+    "feature2Desc": "具身人工智能与机器人整合的全球领导者",
+    "feature3Title": "全球认证体系",
+    "feature3Desc": "面向所有学习者的国际认可资质证书",
+    "feature4Title": "竞赛培训支持",
+    "feature4Desc": "FLL、VEX、RoboCup 及人工智能挑战赛培训"
+  },
+  "about29": {
+    "title": "关于 NAARC",
+    "lead": "北美人工智能与机器人学院由来自美国和加拿大的杰出人工智能科学家、具身智能研究专家、机器人工程师及 STEM 教育专家共同创立。",
+    "paragraph1": "我们专注于人工智能、机器人与具身智能教育，为 K-12、高等教育及专业学习者提供世界级的培训、国际认可的认证及全面的全球竞赛支持。",
+    "paragraph2": "我们的使命是建立全球公认的人工智能与机器人教育卓越中心，培养能够引领和塑造智能科技未来的创新型领袖人才。",
+    "button": "了解更多"
+  },
+  "programs": {
+    "badge": "核心项目",
+    "title": "培训与认证项目",
+    "categoryLabel": "项目",
+    "program1Title": "人工智能与机器人培训",
+    "program1Desc": "线上线下课程，涵盖人工智能基础、机器人编程和自主系统",
+    "program2Title": "教师认证培训",
+    "program2Desc": "面向教育工作者的人工智能教学、机器人指导和 STEM 教学法专业培训",
+    "program3Title": "学生技能认证",
+    "program3Desc": "人工智能素养、机器人工程和具身智能的国际认证",
+    "program4Title": "竞赛备战培训",
+    "program4Desc": "FLL、VEX、RoboCup 及国际人工智能创新挑战赛的专家培训",
+    "program5Title": "创新实验室建设",
+    "program5Desc": "构建人工智能与机器人实验室及培训中心的完整解决方案",
+    "program6Title": "工程创新项目",
+    "program6Desc": "计算机视觉、多模态推理等领域的实践项目式学习"
+  },
+  "cta1": {
+    "badge": "准备好开始了吗？",
+    "title": "提升您的 AI 与机器人职业发展",
+    "button": "立即开始"
+  },
+  "certifications": {
+    "badge": "认证与竞赛",
+    "title": "国际认可的资质证书",
+    "studentCategory": "学生认证",
+    "instructorCategory": "教师认证",
+    "competitionCategory": "竞赛",
+    "cert1Title": "人工智能素养认证",
+    "cert2Title": "机器人工程认证",
+    "cert3Title": "具身智能能力认证",
+    "cert4Title": "人工智能教学认证",
+    "cert5Title": "机器人教学认证",
+    "cert6Title": "FLL、VEX 与 RoboCup 培训"
+  },
+  "cta2": {
+    "title": "开启您的 AI 与机器人学习之旅",
+    "button": "了解更多"
+  },
+  "facts": {
+    "title": "加入我们的全球社区",
+    "subtitle": "NAARC 深受全球数千名学生、教育工作者和教育机构的信赖。",
+    "description": "我们提供完整的教育生态系统，从基础培训到高级认证，再到国际竞赛，助力每一位学员实现职业目标。",
+    "stat1": "培训学生",
+    "stat2": "合作机构",
+    "stat3": "认证教师",
+    "stat4": "覆盖国家"
+  },
+  "testimonial": {
+    "title": "学员成功案例",
+    "testimonial1": "完成 NAARC 的人工智能培训课程后，我成功入职一家领先科技公司担任人工智能工程师。实践项目和专业认证给了我所需的信心。",
+    "name1": "陈明浩",
+    "position1": "TechCorp 人工智能工程师",
+    "testimonial2": "NAARC 的机器人认证为我打开了意想不到的职业大门。完成课程后三个月内，我就加入了一家创新机器人初创公司担任机器人开发工程师。",
+    "name2": "李思雨",
+    "position2": "RoboTech 机器人开发工程师",
+    "testimonial3": "NAARC 的具身智能培训让我实现了职业转型。现在我是一名机器学习专家，将所学知识应用于真实的自主系统项目中。",
+    "name3": "王建国",
+    "position3": "AutoDrive Inc 机器学习专家"
+  },
+  "testimonialHome": {
+    "badge": "学员成功",
+    "title": "学员成功案例分享",
+    "name1": "Emma Williams",
+    "position1": "人工智能研究实习生",
+    "text1": "NAARC 全面的人工智能课程为我提供了追求人工智能研究梦想职业所需的技能和信心。",
+    "name2": "Raj Patel",
+    "position2": "机器人工程师",
+    "text2": "NAARC 的实践机器人培训和国际认证帮助我在顶尖机器人公司获得了职位。",
+    "name3": "Sophie Dubois",
+    "position3": "STEM 教育工作者",
+    "text3": "作为一名教育工作者，NAARC 的教师认证课程为我提供了人工智能和机器人的前沿教学方法。",
+    "name4": "James Kim",
+    "position4": "竞赛冠军",
+    "text4": "NAARC 的竞赛准备课程对我们团队赢得区域 VEX 机器人锦标赛起到了关键作用。"
+  },
+  "team": {
+    "badge": "专家团队",
+    "title": "世界级 AI 与机器人专家团队",
+    "subtitle": "NAARC 专家",
+    "position1": "人工智能研究科学家",
+    "position2": "机器人学教授",
+    "position3": "具身智能专家",
+    "position4": "资深行业工程师"
+  },
+  "contactHome": {
+    "badge": "联系我们",
+    "title": "准备好开始了吗？联系我们",
+    "addressLabel": "地址",
+    "emailLabel": "电子邮箱",
+    "button": "联系我们"
+  },
+  "nav": {
+    "home": "首页",
+    "about": "关于我们",
+    "programs": "课程项目",
+    "certifications": "认证体系",
+    "competitions": "竞赛支持",
+    "contact": "联系我们",
+    "getStarted": "立即开始"
+  },
+  "home": {
+    "hero": {
+      "title": "北美人工智能与机器人学院",
+      "subtitle": "培养下一代人工智能与机器人创新者",
+      "description": "NAARC 是北美领先的专业机构，专注于人工智能、机器人与具身智能教育。我们为 K-12、高等教育及专业学习者提供世界级培训、认证及竞赛支持。",
+      "cta": "探索课程",
+      "ctaSecondary": "了解更多"
+    },
+    "about": {
+      "badge": "关于我们",
+      "title": "构建智能系统的未来",
+      "description": "由来自北美的人工智能科学家、具身智能研究专家、机器人工程师及 STEM 教育专家共同创立，NAARC 提供国际认可的课程，为学生迎接智能时代做好准备。",
+      "feature1Title": "专家主导课程",
+      "feature1Desc": "由顶尖人工智能研究员和机器人教授开发",
+      "feature2Title": "全球认可",
+      "feature2Desc": "国际通用的认证体系",
+      "feature3Title": "完整生态",
+      "feature3Desc": "培训、认证、竞赛及创新实验室",
+      "feature4Title": "具身智能",
+      "feature4Desc": "专注于前沿人工智能应用"
+    },
+    "programs": {
+      "badge": "课程项目",
+      "title": "全面的人工智能与机器人教育",
+      "description": "从基础概念到高级应用，我们的课程涵盖人工智能和机器人教育的全方位内容。",
+      "program1": "人工智能基础与进阶培训",
+      "program1Desc": "从基础到高级应用全面掌握人工智能",
+      "program2": "机器人编程与控制",
+      "program2Desc": "学习机器人设计、编程和自主系统",
+      "program3": "具身智能",
+      "program3Desc": "探索人工智能、机器人与物理系统的交叉领域",
+      "program4": "计算机视觉与感知",
+      "program4Desc": "培养视觉识别和传感器处理技能",
+      "program5": "多模态推理",
+      "program5Desc": "整合多种人工智能模态进行复杂决策",
+      "program6": "工程创新项目",
+      "program6Desc": "通过实践项目式学习应用知识"
+    },
+    "certifications": {
+      "badge": "认证体系",
+      "title": "国际认可的资质证书",
+      "description": "获得展示您专业能力并在全球范围内开启机遇的认证。",
+      "studentTitle": "学生认证",
+      "studentCert1": "人工智能素养认证",
+      "studentCert2": "机器人工程认证",
+      "studentCert3": "具身智能能力认证",
+      "studentCert4": "人工智能项目作品集评价",
+      "instructorTitle": "教师认证",
+      "instructorCert1": "人工智能教学能力认证",
+      "instructorCert2": "机器人教学认证",
+      "instructorCert3": "具身智能项目教学认证",
+      "instructorCert4": "STEM 教学法与 PBL 方法认证"
+    },
+    "competitions": {
+      "badge": "竞赛支持",
+      "title": "在全球舞台上竞技",
+      "description": "在专家培训和支持下参加国际知名的机器人和人工智能竞赛。",
+      "comp1": "FLL（FIRST 乐高联盟）",
+      "comp2": "VEX 机器人竞赛",
+      "comp3": "RoboCup 机器人世界杯",
+      "comp4": "人工智能创新挑战赛",
+      "comp5": "北美工程创新挑战赛（NAEIC）"
+    },
+    "labs": {
+      "badge": "创新实验室",
+      "title": "最先进的学习环境",
+      "description": "我们帮助机构建设世界级的人工智能和机器人设施。",
+      "lab1": "人工智能与机器人创新实验室",
+      "lab2": "具身智能训练中心",
+      "lab3": "工程项目工作室",
+      "lab4": "校园技术中心"
+    },
+    "cta": {
+      "title": "准备好塑造未来了吗？",
+      "description": "加入 NAARC，成为下一代人工智能和机器人创新者的一员。",
+      "button": "立即开始"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "关于 NAARC",
+      "subtitle": "北美领先的人工智能与机器人教育机构"
+    },
+    "mission": {
+      "badge": "我们的使命",
+      "title": "培养未来创新者",
+      "description": "建立全球公认的人工智能与机器人教育卓越中心，培养能够在人工智能驱动的世界中引领创新、塑造未来的优秀人才。"
+    },
+    "vision": {
+      "title": "我们的愿景",
+      "description": "成为人工智能和机器人教育的首选目的地，以具身智能和创新 STEM 教学法的卓越表现获得全球认可。"
+    },
+    "values": {
+      "title": "我们的价值观",
+      "value1": "卓越教育",
+      "value1Desc": "提供世界级的课程和教学",
+      "value2": "创新与研究",
+      "value2Desc": "推进人工智能和机器人的前沿发展",
+      "value3": "全球合作",
+      "value3Desc": "建立跨大洲的合作伙伴关系",
+      "value4": "学生成功",
+      "value4Desc": "赋能每位学习者实现其潜力"
+    },
+    "experts": {
+      "badge": "专家顾问委员会",
+      "title": "由行业领袖指导",
+      "description": "我们的学术权威由杰出的专家委员会支持，他们制定课程标准、认证体系和竞赛评估框架。",
+      "expert1": "北美人工智能研究科学家",
+      "expert2": "大学机器人教授",
+      "expert3": "具身智能专家",
+      "expert4": "资深行业工程师",
+      "expert5": "国际 STEM 课程设计专家",
+      "expert6": "全球竞赛评委"
+    },
+    "advantages": {
+      "badge": "为什么选择 NAARC",
+      "title": "独特优势",
+      "adv1": "正宗北美学术体系",
+      "adv1Desc": "秉承北美独立学术体系，符合全球教育标准",
+      "adv2": "具身智能专业化",
+      "adv2Desc": "具身人工智能教育与机器人技术整合的全球领导者",
+      "adv3": "完整教育生态系统",
+      "adv3Desc": "涵盖培训、认证、竞赛、师资培养和实验室建设的完整解决方案",
+      "adv4": "国际认可度高",
+      "adv4Desc": "全球认可的认证体系，可在世界范围内实施应用",
+      "adv5": "灵活学习模式",
+      "adv5Desc": "提供线上和线下培训选项，满足多样化学习需求",
+      "adv6": "行业资源对接",
+      "adv6Desc": "直通人工智能、机器人和自动化领域的职业发展通道"
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "联系我们",
+      "subtitle": "与 NAARC 取得联系"
+    },
+    "form": {
+      "title": "发送消息",
+      "description": "对我们的课程、认证或合作有疑问？我们随时为您提供帮助。",
+      "name": "姓名",
+      "email": "电子邮箱",
+      "phone": "电话号码",
+      "subject": "主题",
+      "message": "留言",
+      "submit": "发送消息",
+      "success": "感谢您！我们会尽快回复您。",
+      "error": "出现问题，请重试。"
+    },
+    "info": {
+      "title": "联系信息",
+      "address": "地址",
+      "addressValue": "北美",
+      "email": "电子邮箱",
+      "emailValue": "info@naarc.edu",
+      "phone": "电话",
+      "phoneValue": "+1 (XXX) XXX-XXXX"
+    },
+    "programs": {
+      "title": "课程咨询",
+      "description": "对我们的培训课程或认证感兴趣？"
+    },
+    "partnerships": {
+      "title": "合作机会",
+      "description": "探索与 NAARC 的合作机会"
+    },
+    "support": {
+      "title": "学生支持",
+      "description": "获取课程、认证或竞赛方面的帮助"
+    }
+  },
+  "footer": {
+    "about": "NAARC 是北美领先的专业机构，专注于人工智能、机器人与具身智能教育。",
+    "quickLinks": "快速链接",
+    "programs": "课程项目",
+    "certifications": "认证体系",
+    "competitions": "竞赛支持",
+    "contact": "联系我们",
+    "legal": "法律信息",
+    "privacy": "隐私政策",
+    "terms": "服务条款",
+    "followUs": "关注我们",
+    "copyright": "© 2024 NAARC. 版权所有。"
+  },
+  "nav": {
+    "home": "首页",
+    "about": "关于我们",
+    "programs": "课程项目",
+    "aiTraining": "人工智能培训",
+    "robotics": "机器人课程",
+    "embodiedIntelligence": "具身智能",
+    "certifications": "认证项目",
+    "studentCert": "学生认证",
+    "instructorCert": "教师认证",
+    "faq": "常见问题",
+    "contact": "联系我们"
+  },
+  "faq": {
+    "title": "常见问题",
+    "subtitle": "没找到答案？欢迎通过联系表单与我们沟通。",
+    "q1": "NAARC提供哪些课程项目？",
+    "a1": "NAARC提供全面的人工智能和机器人教育项目，包括学生培训课程、教师认证项目、国际竞赛准备（FLL、VEX、RoboCup）以及专业发展工作坊。我们服务于K-12学生、教育工作者和希望提升人工智能与机器人技能的专业人士。",
+    "q2": "NAARC的认证是否获得国际认可？",
+    "a2": "是的，NAARC的认证是国际认可的资质证书。我们的课程由顶尖的人工智能科学家和机器人专家开发，我们的认证被全球的教育机构和雇主所接受。我们与全球组织保持合作伙伴关系，确保我们的标准符合国际基准。",
+    "q3": "入学要求是什么？",
+    "a3": "入学要求因项目而异。对于学生项目，我们欢迎从小学到高中对人工智能和机器人感兴趣的学习者。教师认证需要教学经验或相关教育背景。专业项目可能需要技术先决条件。请联系我们的招生团队了解具体项目要求。",
+    "q4": "你们提供在线课程还是面授课程？",
+    "a4": "我们提供在线和现场学习选项，以适应不同的学习偏好和时间安排。我们的在线课程包括实时互动课程、录制讲座和实践虚拟实验室。现场课程在我们的蒙特利尔和多伦多校区提供，可使用最先进的机器人实验室和设备。",
+    "q5": "如何准备机器人竞赛？",
+    "a5": "NAARC提供专门的竞赛准备项目，涵盖FLL（FIRST乐高联盟）、VEX机器人、RoboCup和其他国际人工智能挑战赛。我们的培训包括技术技能开发、策略指导、团队协作和模拟竞赛。我们的学生在全球竞赛中屡获佳绩。",
+    "q6": "完成NAARC课程后有哪些职业机会？",
+    "a6": "NAARC毕业生从事多样化的职业道路，包括人工智能工程、机器人开发、自动化系统、研究职位和STEM教育。我们的教师认证为学校、培训中心和教育技术公司开辟了机会。许多学生还继续在全球顶尖大学深造。"
+  },
+  "contactPage": {
+    "title": "联系我们",
+    "addressTitle": "地址",
+    "address": "蒙特利尔、多伦多，加拿大",
+    "emailTitle": "邮箱",
+    "formTitle": "给我们留言",
+    "formSubtitle": "通过我们的联系表单与我们联系，我们会尽快回复您。"
+  },
+  "contactForm": {
+    "firstName": "名 *",
+    "lastName": "姓 *",
+    "email": "邮箱 *",
+    "selectDepartment": "选择部门",
+    "admissions": "招生咨询",
+    "programs": "课程项目",
+    "certifications": "认证项目",
+    "generalInquiry": "一般咨询",
+    "message": "留言 *",
+    "messagePlaceholder": "您的留言",
+    "submit": "发送消息",
+    "requiredFields": "这些字段为必填项。",
+    "looksGood": "看起来不错！",
+    "firstNameError": "请输入您的名。",
+    "lastNameError": "请输入您的姓。",
+    "emailError": "请提供有效的邮箱地址。",
+    "departmentError": "请选择一个部门。",
+    "messageError": "请输入您的留言。"
+  },
+  "aboutHero": {
+    "title1": "培养下一代",
+    "title2": "人工智能与机器人创新者",
+    "subtitle": "北美领先的人工智能、机器人和具身智能教育机构。",
+    "button": "联系我们"
+  },
+  "aboutContent": {
+    "badge": "我们是谁？",
+    "title": "以创新教育赋能未来",
+    "description": "NAARC 是由来自美国和加拿大的杰出人工智能科学家、具身智能研究专家、机器人工程师和 STEM 教育专家创立的独立北美机构。我们专注于为各级学习者提供世界级培训、国际认可的认证和全面的竞赛支持。",
+    "point1": "由顶尖人工智能科学家和机器人教授开发的专家主导课程体系",
+    "point2": "获得全球教育机构和雇主认可的国际认证",
+    "point3": "从 K-12 到专业发展的完整培训生态系统",
+    "point4": "在培养学生参加全球机器人竞赛方面拥有卓越表现"
+  },
+  "aboutCards": {
+    "visionTitle": "我们的愿景",
+    "visionDesc": "成为全球公认的人工智能与机器人教育领导者，培养能够塑造智能技术和自动化未来的创新型人才。",
+    "missionTitle": "我们的使命",
+    "missionDesc": "为 K-12、高等教育和专业学习者提供世界级的人工智能、机器人和具身智能培训、国际认可的认证以及全面的全球竞赛支持。",
+    "valuesTitle": "我们的价值观",
+    "valuesDesc": "卓越教育、创新精神、国际标准、学生成功。我们致力于提供卓越的学习体验，赋能每位学生充分发挥其潜力。"
+  },
+  "footer": {
+    "copyright": "© 2025 NAARC. 版权所有。",
+    "contactTitle": "联系我们",
+    "quickLinksTitle": "快速链接",
+    "aboutUs": "关于我们",
+    "programs": "课程项目",
+    "certifications": "认证项目",
+    "faq": "常见问题",
+    "contact": "联系我们",
+    "newsletterTitle": "订阅通讯",
+    "newsletterDesc": "订阅我们的通讯以获取最新消息和更新。",
+    "emailPlaceholder": "邮箱地址",
+    "joinButton": "订阅"
+  }
+}

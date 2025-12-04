@@ -1,0 +1,407 @@
+{
+  "hero": {
+    "slide1Title": "Shape the Future with AI & Robotics",
+    "slide1Subtitle": "North America's Premier Institution for Artificial Intelligence, Robotics, and Embodied Intelligence Education",
+    "slide1Button": "Explore Programs",
+    "slide2Title": "Where Innovation Meets Excellence",
+    "slide2Subtitle": "Join thousands of students worldwide earning internationally recognized certifications in AI and Robotics",
+    "slide2Button": "Get Started Today"
+  },
+  "about21": {
+    "badge": "Why Choose NAARC",
+    "title": "Complete AI & Robotics Education Ecosystem",
+    "feature1Title": "Expert-Led Programs",
+    "feature1Desc": "Curriculum by leading AI scientists and robotics professors",
+    "feature2Title": "Embodied Intelligence",
+    "feature2Desc": "Global leader in embodied AI and robotics integration",
+    "feature3Title": "Global Certification",
+    "feature3Desc": "Internationally recognized credentials for all learners",
+    "feature4Title": "Competition Training",
+    "feature4Desc": "Preparation for FLL, VEX, RoboCup, and AI challenges"
+  },
+  "about29": {
+    "title": "About NAARC",
+    "lead": "North America AI & Robotics College is an independent institution founded by leading AI scientists, embodied intelligence researchers, robotics engineers, and STEM education experts from the United States and Canada.",
+    "paragraph1": "We specialize in AI, Robotics, and Embodied Intelligence education, providing world-class training, internationally recognized certification, and comprehensive global competition support for K-12, higher education, and professional learners.",
+    "paragraph2": "Our mission is to establish a globally recognized center of excellence in AI and Robotics education, cultivating innovative leaders who will shape the future of intelligent technology.",
+    "button": "Learn More"
+  },
+  "programs": {
+    "badge": "Core Programs",
+    "title": "Training & Certification Programs",
+    "categoryLabel": "Program",
+    "program1Title": "AI & Robotics Training",
+    "program1Desc": "Online and onsite programs covering AI foundations, robotics programming, and autonomous systems",
+    "program2Title": "Instructor Certification",
+    "program2Desc": "Professional training for educators in AI teaching, robotics instruction, and STEM pedagogy",
+    "program3Title": "Student Certification",
+    "program3Desc": "International credentials in AI literacy, robotics engineering, and embodied intelligence",
+    "program4Title": "Competition Preparation",
+    "program4Desc": "Expert training for FLL, VEX, RoboCup, and international AI innovation challenges",
+    "program5Title": "Innovation Lab Development",
+    "program5Desc": "Complete solutions for building AI & robotics labs and training centers",
+    "program6Title": "Engineering Projects",
+    "program6Desc": "Hands-on project-based learning in computer vision, multimodal reasoning, and more"
+  },
+  "cta1": {
+    "badge": "Ready to Start?",
+    "title": "Advance Your Career in AI & Robotics",
+    "button": "Get Started Today"
+  },
+  "certifications": {
+    "badge": "Certifications & Competitions",
+    "title": "Internationally Recognized Credentials",
+    "studentCategory": "Student Certification",
+    "instructorCategory": "Instructor Certification",
+    "competitionCategory": "Competition",
+    "cert1Title": "AI Literacy Certificate",
+    "cert2Title": "Robotics Engineering Certificate",
+    "cert3Title": "Embodied Intelligence Competency",
+    "cert4Title": "AI Teaching Certification",
+    "cert5Title": "Robotics Instruction Certification",
+    "cert6Title": "FLL, VEX & RoboCup Training"
+  },
+  "cta2": {
+    "title": "Transform Your AI & Robotics Journey",
+    "button": "Learn More About Us"
+  },
+  "facts": {
+    "title": "Join Our Growing Community",
+    "subtitle": "NAARC is trusted by thousands of students, educators, and institutions worldwide.",
+    "description": "Our comprehensive ecosystem supports learners at every stage, from foundational training to advanced certifications and international competitions.",
+    "stat1": "Students Trained",
+    "stat2": "Partner Institutions",
+    "stat3": "Certified Instructors",
+    "stat4": "Countries Reached"
+  },
+  "testimonial": {
+    "title": "Success Stories",
+    "testimonial1": "After completing NAARC's AI training program, I landed a position as an AI Engineer at a leading tech company. The hands-on projects and certification gave me the confidence I needed.",
+    "name1": "Michael Chen",
+    "position1": "AI Engineer at TechCorp",
+    "testimonial2": "NAARC's robotics certification opened doors I never thought possible. Within 3 months of completing the program, I joined an innovative robotics startup as a Robotics Developer.",
+    "name2": "Sarah Johnson",
+    "position2": "Robotics Developer at RoboTech",
+    "testimonial3": "The embodied intelligence training at NAARC was transformative. I now work as a Machine Learning Specialist, applying everything I learned to real-world autonomous systems.",
+    "name3": "David Martinez",
+    "position3": "ML Specialist at AutoDrive Inc"
+  },
+  "testimonialHome": {
+    "badge": "Student Success",
+    "title": "Success Stories from Our Students",
+    "name1": "Emma Williams",
+    "position1": "AI Research Intern",
+    "text1": "NAARC's comprehensive AI program gave me the skills and confidence to pursue my dream career in artificial intelligence research.",
+    "name2": "Raj Patel",
+    "position2": "Robotics Engineer",
+    "text2": "The hands-on robotics training and international certification from NAARC helped me secure a position at a top robotics company.",
+    "name3": "Sophie Dubois",
+    "position3": "STEM Educator",
+    "text3": "As an educator, NAARC's instructor certification program equipped me with cutting-edge teaching methods for AI and robotics.",
+    "name4": "James Kim",
+    "position4": "Competition Winner",
+    "text4": "NAARC's competition preparation program was instrumental in our team winning the regional VEX Robotics championship."
+  },
+  "team": {
+    "badge": "Expert Team",
+    "title": "World-Class AI & Robotics Experts",
+    "subtitle": "NAARC Expert",
+    "position1": "AI Research Scientist",
+    "position2": "Robotics Professor",
+    "position3": "Embodied Intelligence Specialist",
+    "position4": "Senior Industry Engineer"
+  },
+  "contactHome": {
+    "badge": "Get In Touch",
+    "title": "Ready to Start? Let's Connect.",
+    "addressLabel": "Address",
+    "emailLabel": "E-mail",
+    "button": "Contact Us"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "programs": "Programs",
+    "certifications": "Certifications",
+    "competitions": "Competitions",
+    "contact": "Contact",
+    "getStarted": "Get Started"
+  },
+  "home": {
+    "hero": {
+      "title": "North America AI & Robotics College",
+      "subtitle": "Empowering the Next Generation of AI & Robotics Innovators",
+      "description": "NAARC is a leading North American institution specializing in AI, Robotics, and Embodied Intelligence education. We provide world-class training, certification, and competition support for K-12, higher education, and professional learners.",
+      "cta": "Explore Programs",
+      "ctaSecondary": "Learn More"
+    },
+    "about": {
+      "badge": "Who We Are",
+      "title": "Building the Future of Intelligent Systems",
+      "description": "Founded by AI scientists, embodied intelligence researchers, robotics engineers, and STEM education experts from across North America, NAARC delivers internationally recognized programs that prepare students for the intelligent era.",
+      "feature1Title": "Expert-Led Curriculum",
+      "feature1Desc": "Developed by leading AI researchers and robotics professors",
+      "feature2Title": "Global Recognition",
+      "feature2Desc": "Internationally exportable certification system",
+      "feature3Title": "Complete Ecosystem",
+      "feature3Desc": "Training, certification, competitions, and innovation labs",
+      "feature4Title": "Embodied Intelligence",
+      "feature4Desc": "Specialized focus on cutting-edge AI applications"
+    },
+    "programs": {
+      "badge": "Our Programs",
+      "title": "Comprehensive AI & Robotics Education",
+      "description": "From foundational concepts to advanced applications, our programs cover the full spectrum of AI and robotics education.",
+      "program1": "AI Foundations & Advanced Training",
+      "program1Desc": "Master artificial intelligence from basics to advanced applications",
+      "program2": "Robotics Programming & Control",
+      "program2Desc": "Learn robot design, programming, and autonomous systems",
+      "program3": "Embodied Intelligence",
+      "program3Desc": "Explore the intersection of AI, robotics, and physical systems",
+      "program4": "Computer Vision & Perception",
+      "program4Desc": "Develop skills in visual recognition and sensor processing",
+      "program5": "Multimodal Reasoning",
+      "program5Desc": "Integrate multiple AI modalities for complex decision-making",
+      "program6": "Engineering Innovation Projects",
+      "program6Desc": "Apply knowledge through hands-on project-based learning"
+    },
+    "certifications": {
+      "badge": "Certifications",
+      "title": "Internationally Recognized Credentials",
+      "description": "Earn certifications that demonstrate your expertise and open doors globally.",
+      "studentTitle": "Student Certifications",
+      "studentCert1": "AI Literacy Certificate",
+      "studentCert2": "Robotics Engineering Certificate",
+      "studentCert3": "Embodied Intelligence Competency",
+      "studentCert4": "AI Project Portfolio Evaluation",
+      "instructorTitle": "Instructor Certifications",
+      "instructorCert1": "AI Teaching Competency",
+      "instructorCert2": "Robotics Instruction Certification",
+      "instructorCert3": "Embodied Intelligence Project Coaching",
+      "instructorCert4": "STEM Pedagogy & PBL Methods"
+    },
+    "competitions": {
+      "badge": "Competitions",
+      "title": "Compete on the Global Stage",
+      "description": "Participate in prestigious international robotics and AI competitions with expert training and support.",
+      "comp1": "FLL (FIRST LEGO League)",
+      "comp2": "VEX Robotics",
+      "comp3": "RoboCup",
+      "comp4": "AI Innovation Challenge",
+      "comp5": "North America Engineering Innovation Cup (NAEIC)"
+    },
+    "labs": {
+      "badge": "Innovation Labs",
+      "title": "State-of-the-Art Learning Environments",
+      "description": "We help institutions build world-class AI and robotics facilities.",
+      "lab1": "AI & Robotics Innovation Labs",
+      "lab2": "Embodied Intelligence Training Centers",
+      "lab3": "Engineering Project Studios",
+      "lab4": "Campus Technology Hubs"
+    },
+    "cta": {
+      "title": "Ready to Shape the Future?",
+      "description": "Join NAARC and become part of the next generation of AI and robotics innovators.",
+      "button": "Get Started Today"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "About NAARC",
+      "subtitle": "Leading North American AI & Robotics Education"
+    },
+    "mission": {
+      "badge": "Our Mission",
+      "title": "Cultivating Future Innovators",
+      "description": "To establish a globally recognized center of excellence in AI and Robotics education, preparing students to lead and innovate in an AI-driven world."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "description": "To be the premier destination for AI and robotics education, recognized worldwide for excellence in embodied intelligence and innovative STEM pedagogy."
+    },
+    "values": {
+      "title": "Our Values",
+      "value1": "Excellence in Education",
+      "value1Desc": "Delivering world-class curriculum and instruction",
+      "value2": "Innovation & Research",
+      "value2Desc": "Advancing the frontiers of AI and robotics",
+      "value3": "Global Collaboration",
+      "value3Desc": "Building partnerships across continents",
+      "value4": "Student Success",
+      "value4Desc": "Empowering every learner to achieve their potential"
+    },
+    "experts": {
+      "badge": "Expert Advisory Committee",
+      "title": "Guided by Industry Leaders",
+      "description": "Our academic authority is supported by a distinguished board of experts who develop curriculum standards, certification systems, and competition evaluation frameworks.",
+      "expert1": "North American AI Research Scientists",
+      "expert2": "University Robotics Professors",
+      "expert3": "Embodied Intelligence Experts",
+      "expert4": "Senior Industry Engineers",
+      "expert5": "International STEM Curriculum Designers",
+      "expert6": "Global Competition Judges"
+    },
+    "advantages": {
+      "badge": "Why Choose NAARC",
+      "title": "Unique Advantages",
+      "adv1": "Authentic North American Academic Framework",
+      "adv1Desc": "Independent North American academic system with global standards",
+      "adv2": "Embodied Intelligence Specialization",
+      "adv2Desc": "Global leader in embodied AI education and robotics integration",
+      "adv3": "Complete Education Ecosystem",
+      "adv3Desc": "Training, certification, competitions, faculty development, and lab solutions",
+      "adv4": "International Recognition",
+      "adv4Desc": "Globally accepted certifications with worldwide implementation",
+      "adv5": "Flexible Learning",
+      "adv5Desc": "Online and onsite training options for diverse learning needs",
+      "adv6": "Industry Connections",
+      "adv6Desc": "Direct pathways to careers in AI, robotics, and automation"
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "Contact Us",
+      "subtitle": "Get in Touch with NAARC"
+    },
+    "form": {
+      "title": "Send Us a Message",
+      "description": "Have questions about our programs, certifications, or partnerships? We're here to help.",
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Send Message",
+      "success": "Thank you! We'll get back to you soon.",
+      "error": "Something went wrong. Please try again."
+    },
+    "info": {
+      "title": "Contact Information",
+      "address": "Address",
+      "addressValue": "North America",
+      "email": "Email",
+      "emailValue": "info@naarc.edu",
+      "phone": "Phone",
+      "phoneValue": "+1 (XXX) XXX-XXXX"
+    },
+    "programs": {
+      "title": "Program Inquiries",
+      "description": "Interested in our training programs or certifications?"
+    },
+    "partnerships": {
+      "title": "Partnership Opportunities",
+      "description": "Explore collaboration opportunities with NAARC"
+    },
+    "support": {
+      "title": "Student Support",
+      "description": "Get help with courses, certifications, or competitions"
+    }
+  },
+  "footer": {
+    "about": "NAARC is a leading North American institution specializing in AI, Robotics, and Embodied Intelligence education.",
+    "quickLinks": "Quick Links",
+    "programs": "Programs",
+    "certifications": "Certifications",
+    "competitions": "Competitions",
+    "contact": "Contact",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "followUs": "Follow Us",
+    "copyright": "© 2024 NAARC. All rights reserved."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "programs": "Programs",
+    "aiTraining": "AI Training",
+    "robotics": "Robotics",
+    "embodiedIntelligence": "Embodied Intelligence",
+    "certifications": "Certifications",
+    "studentCert": "Student Certifications",
+    "instructorCert": "Instructor Certifications",
+    "faq": "FAQ",
+    "contact": "Contact"
+  },
+  "faq": {
+    "title": "FAQ",
+    "subtitle": "Can't find your answer? Feel free to reach out through our contact form.",
+    "q1": "What programs does NAARC offer?",
+    "a1": "NAARC offers comprehensive AI and Robotics education programs including student training courses, instructor certification programs, international competition preparation (FLL, VEX, RoboCup), and professional development workshops. We serve K-12 students, educators, and professionals seeking to advance their skills in artificial intelligence and robotics.",
+    "q2": "Are NAARC certifications internationally recognized?",
+    "a2": "Yes, NAARC certifications are internationally recognized credentials. Our programs are developed by leading AI scientists and robotics experts, and our certifications are accepted by educational institutions and employers worldwide. We maintain partnerships with global organizations to ensure our standards meet international benchmarks.",
+    "q3": "What are the admission requirements?",
+    "a3": "Admission requirements vary by program. For student programs, we welcome learners from elementary to high school levels with an interest in AI and robotics. Instructor certification requires teaching experience or relevant educational background. Professional programs may require technical prerequisites. Contact our admissions team for specific program requirements.",
+    "q4": "Do you offer online or in-person classes?",
+    "a4": "We offer both online and onsite learning options to accommodate different learning preferences and schedules. Our online programs feature live interactive sessions, recorded lectures, and hands-on virtual labs. Onsite programs are available at our Montreal and Toronto locations, providing access to state-of-the-art robotics labs and equipment.",
+    "q5": "How can I prepare for robotics competitions?",
+    "a5": "NAARC provides specialized competition preparation programs for FLL (FIRST LEGO League), VEX Robotics, RoboCup, and other international AI challenges. Our training includes technical skills development, strategy coaching, team collaboration, and mock competitions. We have a proven track record of students achieving top rankings in global competitions.",
+    "q6": "What career opportunities are available after completing NAARC programs?",
+    "a6": "NAARC graduates pursue diverse career paths including AI engineering, robotics development, automation systems, research positions, and STEM education. Our instructor certification opens opportunities in schools, training centers, and educational technology companies. Many students also continue to advanced studies at top universities worldwide."
+  },
+  "contactPage": {
+    "title": "Get in Touch",
+    "addressTitle": "Address",
+    "address": "Montreal, Toronto, Canada",
+    "emailTitle": "Email",
+    "formTitle": "Drop Us a Line",
+    "formSubtitle": "Reach out to us from our contact form and we will get back to you shortly."
+  },
+  "contactForm": {
+    "firstName": "First Name *",
+    "lastName": "Last Name *",
+    "email": "Email *",
+    "selectDepartment": "Select a department",
+    "admissions": "Admissions",
+    "programs": "Programs",
+    "certifications": "Certifications",
+    "generalInquiry": "General Inquiry",
+    "message": "Message *",
+    "messagePlaceholder": "Your message",
+    "submit": "Send message",
+    "requiredFields": "These fields are required.",
+    "looksGood": "Looks good!",
+    "firstNameError": "Please enter your first name.",
+    "lastNameError": "Please enter your last name.",
+    "emailError": "Please provide a valid email address.",
+    "departmentError": "Please select a department.",
+    "messageError": "Please enter your message."
+  },
+  "aboutHero": {
+    "title1": "Empowering the Next Generation of",
+    "title2": "AI & Robotics Innovators",
+    "subtitle": "North America's leading institution dedicated to advancing artificial intelligence, robotics, and embodied intelligence education.",
+    "button": "Contact Us"
+  },
+  "aboutContent": {
+    "badge": "Who Are We?",
+    "title": "Empowering Innovation Through Education",
+    "description": "NAARC is an independent North American institution founded by distinguished AI scientists, embodied intelligence researchers, robotics engineers, and STEM education experts from the United States and Canada. We specialize in providing world-class training, internationally recognized certifications, and comprehensive competition support for learners at all levels.",
+    "point1": "Expert-led curriculum developed by leading AI scientists and robotics professors",
+    "point2": "Internationally recognized certifications accepted by institutions and employers worldwide",
+    "point3": "Comprehensive training ecosystem from K-12 to professional development",
+    "point4": "Proven excellence in preparing students for global robotics competitions"
+  },
+  "aboutCards": {
+    "visionTitle": "Our Vision",
+    "visionDesc": "To be a globally recognized leader in AI and Robotics education, cultivating innovative minds who will shape the future of intelligent technology and automation.",
+    "missionTitle": "Our Mission",
+    "missionDesc": "To provide world-class AI, Robotics, and Embodied Intelligence training, internationally recognized certification, and comprehensive global competition support for K-12, higher education, and professional learners.",
+    "valuesTitle": "Our Values",
+    "valuesDesc": "Educational excellence, innovation spirit, international standards, and student success. We are committed to providing exceptional learning experiences that empower every student to achieve their full potential."
+  },
+  "footer": {
+    "copyright": "© 2025 NAARC. All rights reserved.",
+    "contactTitle": "Get in Touch",
+    "quickLinksTitle": "Quick Links",
+    "aboutUs": "About Us",
+    "programs": "Programs",
+    "certifications": "Certifications",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "newsletterTitle": "Our Newsletter",
+    "newsletterDesc": "Subscribe to our newsletter to get our news & updates delivered to you.",
+    "emailPlaceholder": "Email Address",
+    "joinButton": "Join"
+  }
+}
